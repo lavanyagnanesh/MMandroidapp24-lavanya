@@ -1,0 +1,178 @@
+[
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_savings.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_bg_bottom_tab_idle.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\bg_bottom_tab_idle.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_sign_up.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_sign_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_savings.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_price_watch.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_price_watch.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_chart.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_chart.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_toolbar_calculator_foreground.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_toolbar_calculator_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_item_board_price.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_board_price.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_splash.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_sante_logo.png.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\sante_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_tracker.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_earnings.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_earnings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_item_calculation.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_calculation.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\color_bottom_nav_colors.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\color\\bottom_nav_colors.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_price_board.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_help.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_help.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-debug-52:/layout_fragment_price_board.xml.flat",
+        "source": "com.sante.priceindex.app-main-54:/layout/fragment_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_bg_bottom_tab_selected.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\bg_bottom_tab_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_home_dot.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_home_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_profit_calculator.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_profit_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_prices.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_prices.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_sante_logo.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_sante_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_board.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_item_trend.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_trend.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_toolbar_calculator.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_toolbar_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_sign_in.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\drawable_ic_money.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\drawable\\ic_money.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_literacy.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_literacy.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_fragment_trends.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_trends.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_item_price.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_price.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\layout_item_earning.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_earning.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-debug-52:\\menu_top_app_bar_menu.xml.flat",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\menu\\top_app_bar_menu.xml"
+    }
+]

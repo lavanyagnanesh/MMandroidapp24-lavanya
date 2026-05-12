@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_login.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_item_price.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/item_price.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_earnings.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_earnings.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_literacy.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_literacy.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_item_board_price.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/item_board_price.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_price_board.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_price_board.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_home.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_profit_calculator.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_profit_calculator.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_settings.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_price_watch.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_price_watch.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_splash.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/navigation_nav_graph.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-4:/layout_fragment_trends.xml.flat",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_trends.xml"
+    }
+]

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="dark_gray">#FF333333</color>
+    <color name="light_gray">#FFCCCCCC</color>
+    <color name="trend_down">#FFFF0000</color>
+    <color name="trend_stable">#FFFFFF00</color>
+    <color name="trend_up">#FF00FF00</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow_bright">#FFFF00</color>
+    <color name="yellow_dark">#FFCC00</color>
+    <string name="app_name">Sante-Price Index</string>
+    <string name="continue_btn">Continue</string>
+    <string name="login_title">Welcome to Sante</string>
+    <string name="save_user">Save User Locally</string>
+    <string name="shop_name">Shop Name</string>
+    <string name="tagline">Smart Pricing for Smart Vendors</string>
+    <string name="vendor_name">Vendor Name</string>
+    <style name="Base.Theme.SantePriceIndex" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/yellow_dark</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/dark_gray</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+    <style name="Theme.SantePriceIndex" parent="Base.Theme.SantePriceIndex"/>
+    <style name="Theme.SantePriceIndex.NoActionBar" parent="Theme.SantePriceIndex"/>
+</resources>

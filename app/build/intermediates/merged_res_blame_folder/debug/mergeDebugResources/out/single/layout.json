@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_savings.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\item_price.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_price.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-51:/layout/fragment_price_board.xml",
+        "source": "com.sante.priceindex.app-main-54:/layout/fragment_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\item_calculation.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_calculation.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\item_earning.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_earning.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\item_trend.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_trend.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_login.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_earnings.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_earnings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_splash.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_trends.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_trends.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_sign_in.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\item_board_price.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\item_board_price.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_price_board.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_sign_up.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_sign_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_literacy.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_literacy.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_profit_calculator.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_profit_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_prices.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_prices.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_price_watch.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_price_watch.xml"
+    },
+    {
+        "merged": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-mergeDebugResources-51:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\lavan\\.gradle\\daemon\\9.0.0\\com.sante.priceindex.app-main-54:\\layout\\fragment_home.xml"
+    }
+]

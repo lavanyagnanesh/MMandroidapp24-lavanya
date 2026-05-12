@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sante-Price Index</string>
+    <string name="tagline">Price clarity for confident selling</string>
+    <string name="continue_btn">Continue</string>
+    <string name="save_user">Save User Locally</string>
+    <string name="vendor_name">Vendor Name</string>
+    <string name="shop_name">Shop Name</string>
+    <string name="login_title">Welcome to Sante</string>
+    <string name="password_rules">Minimum 8 characters with uppercase, lowercase, and number</string>
+</resources>

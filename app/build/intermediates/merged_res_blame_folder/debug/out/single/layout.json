@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_home.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_settings.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_price_watch.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_price_watch.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_login.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_trends.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_trends.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_splash.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/item_price.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/item_price.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/item_board_price.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/item_board_price.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_literacy.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_literacy.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_profit_calculator.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_profit_calculator.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_earnings.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_earnings.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-3:/layout/fragment_price_board.xml",
+        "source": "com.sante.priceindex.app-main-6:/layout/fragment_price_board.xml"
+    }
+]

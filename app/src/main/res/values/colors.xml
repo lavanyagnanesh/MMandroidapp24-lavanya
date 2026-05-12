@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="honey_orange">#FFA757</color>
+    <color name="soft_cream">#FAF3EB</color>
+    <color name="warm_beige">#F5E6D3</color>
+    <color name="deep_caramel">#D9822B</color>
+    <color name="light_peach">#FFD2A6</color>
+    <color name="off_white">#FFF9F4</color>
+    <color name="yellow_bright">#FFA757</color>
+    <color name="yellow_dark">#D9822B</color>
+    <color name="dark_gray">#2B2B2B</color>
+    <color name="light_gray">#8A6B4F</color>
+    <color name="phonepe_purple">#FFA757</color>
+    <color name="phonepe_purple_dark">#D9822B</color>
+    <color name="phonepe_lavender">#FFF1E2</color>
+    <color name="phonepe_bg">#FAF3EB</color>
+    <color name="phonepe_card">#FFF9F4</color>
+    <color name="phonepe_text">#2B2B2B</color>
+    <color name="phonepe_muted">#8A6B4F</color>
+    <color name="phonepe_border">#E7D6C5</color>
+    <color name="phonepe_surface_alt">#F6E7D7</color>
+    <color name="phonepe_surface_strong">#F2D0AE</color>
+    <color name="phonepe_primary_soft">#FFA757</color>
+    <color name="phonepe_primary_strong">#D9822B</color>
+    <color name="phonepe_success_bg">#FFE9D2</color>
+    <color name="phonepe_danger_bg">#FADBC4</color>
+    <color name="phonepe_warning_bg">#F8E5D0</color>
+    <color name="phonepe_warning_text">#D9822B</color>
+    <color name="phonepe_success_text">#A65B16</color>
+
+    <color name="trends_bg">#000000</color>
+    <color name="trends_surface">#000000</color>
+    <color name="trends_text">#FFFF00</color>
+    <color name="trends_muted">#FFE85C</color>
+    <color name="trends_border">#FFFF00</color>
+    <color name="trends_accent">#FFFF00</color>
+    
+    <color name="trend_up">#12805C</color>
+    <color name="trend_down">#C93A3A</color>
+    <color name="trend_stable">#A76A00</color>
+</resources>

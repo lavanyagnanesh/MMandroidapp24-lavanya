@@ -1,0 +1,49 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SantePriceIndex" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/phonepe_purple</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">@color/phonepe_lavender</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+        <item name="colorSecondary">@color/yellow_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/phonepe_bg</item>
+        <item name="colorOnBackground">@color/phonepe_text</item>
+        <item name="colorSurface">@color/phonepe_card</item>
+        <item name="colorOnSurface">@color/phonepe_text</item>
+        <item name="colorSurfaceVariant">@color/phonepe_surface_alt</item>
+        <item name="android:colorAccent">@color/phonepe_purple</item>
+        <item name="android:navigationBarColor">@color/phonepe_card</item>
+        <item name="android:statusBarColor">@color/phonepe_purple_dark</item>
+        <item name="materialCardViewFilledStyle">@style/Widget.Sante.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Sante.Button</item>
+        <item name="textInputStyle">@style/Widget.Sante.TextInputLayout</item>
+    </style>
+
+    <style name="Theme.SantePriceIndex" parent="Base.Theme.SantePriceIndex" />
+    <style name="Theme.SantePriceIndex.NoActionBar" parent="Theme.SantePriceIndex" />
+
+    <style name="Widget.Sante.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/phonepe_card</item>
+        <item name="strokeColor">@color/phonepe_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Sante.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/phonepe_surface_strong</item>
+        <item name="android:textColor">@color/phonepe_text</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+
+    <style name="Widget.Sante.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/phonepe_surface_alt</item>
+        <item name="boxCornerRadiusTopStart">18dp</item>
+        <item name="boxCornerRadiusTopEnd">18dp</item>
+        <item name="boxCornerRadiusBottomStart">18dp</item>
+        <item name="boxCornerRadiusBottomEnd">18dp</item>
+        <item name="hintTextColor">@color/phonepe_muted</item>
+        <item name="boxStrokeColor">@color/phonepe_border</item>
+        <item name="android:textColorHint">@color/phonepe_muted</item>
+    </style>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.sante.priceindex.ui.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_pricesFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.sante.priceindex.ui.SignInFragment"
+        android:label="Sign In"
+        tools:layout="@layout/fragment_sign_in">
+        <action
+            android:id="@+id/action_signInFragment_to_pricesFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_signInFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.sante.priceindex.ui.SignUpFragment"
+        android:label="Create Account"
+        tools:layout="@layout/fragment_sign_up">
+        <action
+            android:id="@+id/action_signUpFragment_to_pricesFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Bottom Navigation Tabs -->
+    <fragment android:id="@+id/homeFragment" android:name="com.sante.priceindex.ui.HomeFragment" android:label="Home" tools:layout="@layout/fragment_home" />
+    <fragment android:id="@+id/pricesFragment" android:name="com.sante.priceindex.ui.PricesFragment" android:label="Prices" tools:layout="@layout/fragment_prices" />
+    <fragment android:id="@+id/trendsFragment" android:name="com.sante.priceindex.ui.TrendsFragment" android:label="Market Trends" tools:layout="@layout/fragment_trends" />
+    <fragment android:id="@+id/earningsFragment" android:name="com.sante.priceindex.ui.EarningsFragment" android:label="Earnings Tracker" tools:layout="@layout/fragment_earnings" />
+    <fragment android:id="@+id/savingsFragment" android:name="com.sante.priceindex.ui.SavingsFragment" android:label="Savings" tools:layout="@layout/fragment_savings" />
+    <fragment android:id="@+id/profileFragment" android:name="com.sante.priceindex.ui.ProfileFragment" android:label="Profile" tools:layout="@layout/fragment_profile" />
+    <fragment android:id="@+id/priceBoardFragment" android:name="com.sante.priceindex.ui.PriceBoardFragment" android:label="Digital Board" tools:layout="@layout/fragment_price_board" />
+    <fragment android:id="@+id/profitCalculatorFragment" android:name="com.sante.priceindex.ui.ProfitCalculatorFragment" android:label="Profit Calculator" tools:layout="@layout/fragment_profit_calculator" />
+
+</navigation>

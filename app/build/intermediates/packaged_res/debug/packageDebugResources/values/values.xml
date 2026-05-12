@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="dark_gray">#2B2B2B</color>
+    <color name="deep_caramel">#D9822B</color>
+    <color name="honey_orange">#FFA757</color>
+    <color name="light_gray">#8A6B4F</color>
+    <color name="light_peach">#FFD2A6</color>
+    <color name="off_white">#FFF9F4</color>
+    <color name="phonepe_bg">#FAF3EB</color>
+    <color name="phonepe_border">#E7D6C5</color>
+    <color name="phonepe_card">#FFF9F4</color>
+    <color name="phonepe_danger_bg">#FADBC4</color>
+    <color name="phonepe_lavender">#FFF1E2</color>
+    <color name="phonepe_muted">#8A6B4F</color>
+    <color name="phonepe_primary_soft">#FFA757</color>
+    <color name="phonepe_primary_strong">#D9822B</color>
+    <color name="phonepe_purple">#FFA757</color>
+    <color name="phonepe_purple_dark">#D9822B</color>
+    <color name="phonepe_success_bg">#FFE9D2</color>
+    <color name="phonepe_success_text">#A65B16</color>
+    <color name="phonepe_surface_alt">#F6E7D7</color>
+    <color name="phonepe_surface_strong">#F2D0AE</color>
+    <color name="phonepe_text">#2B2B2B</color>
+    <color name="phonepe_warning_bg">#F8E5D0</color>
+    <color name="phonepe_warning_text">#D9822B</color>
+    <color name="soft_cream">#FAF3EB</color>
+    <color name="trend_down">#C93A3A</color>
+    <color name="trend_stable">#A76A00</color>
+    <color name="trend_up">#12805C</color>
+    <color name="trends_accent">#FFFF00</color>
+    <color name="trends_bg">#000000</color>
+    <color name="trends_border">#FFFF00</color>
+    <color name="trends_muted">#FFE85C</color>
+    <color name="trends_surface">#000000</color>
+    <color name="trends_text">#FFFF00</color>
+    <color name="warm_beige">#F5E6D3</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow_bright">#FFA757</color>
+    <color name="yellow_dark">#D9822B</color>
+    <string name="app_name">Sante-Price Index</string>
+    <string name="continue_btn">Continue</string>
+    <string name="login_title">Welcome to Sante</string>
+    <string name="password_rules">Minimum 8 characters with uppercase, lowercase, and number</string>
+    <string name="save_user">Save User Locally</string>
+    <string name="shop_name">Shop Name</string>
+    <string name="tagline">Price clarity for confident selling</string>
+    <string name="vendor_name">Vendor Name</string>
+    <style name="Base.Theme.SantePriceIndex" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/phonepe_purple</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">@color/phonepe_lavender</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+        <item name="colorSecondary">@color/yellow_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/phonepe_bg</item>
+        <item name="colorOnBackground">@color/phonepe_text</item>
+        <item name="colorSurface">@color/phonepe_card</item>
+        <item name="colorOnSurface">@color/phonepe_text</item>
+        <item name="colorSurfaceVariant">@color/phonepe_surface_alt</item>
+        <item name="android:colorAccent">@color/phonepe_purple</item>
+        <item name="android:navigationBarColor">@color/phonepe_card</item>
+        <item name="android:statusBarColor">@color/phonepe_purple_dark</item>
+        <item name="materialCardViewFilledStyle">@style/Widget.Sante.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Sante.Button</item>
+        <item name="textInputStyle">@style/Widget.Sante.TextInputLayout</item>
+    </style>
+    <style name="Theme.SantePriceIndex" parent="Base.Theme.SantePriceIndex"/>
+    <style name="Theme.SantePriceIndex.NoActionBar" parent="Theme.SantePriceIndex"/>
+    <style name="Widget.Sante.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/phonepe_surface_strong</item>
+        <item name="android:textColor">@color/phonepe_text</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+    <style name="Widget.Sante.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/phonepe_card</item>
+        <item name="strokeColor">@color/phonepe_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    <style name="Widget.Sante.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/phonepe_surface_alt</item>
+        <item name="boxCornerRadiusTopStart">18dp</item>
+        <item name="boxCornerRadiusTopEnd">18dp</item>
+        <item name="boxCornerRadiusBottomStart">18dp</item>
+        <item name="boxCornerRadiusBottomEnd">18dp</item>
+        <item name="hintTextColor">@color/phonepe_muted</item>
+        <item name="boxStrokeColor">@color/phonepe_border</item>
+        <item name="android:textColorHint">@color/phonepe_muted</item>
+    </style>
+</resources>

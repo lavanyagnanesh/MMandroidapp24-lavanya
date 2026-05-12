@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.sante.priceindex.ui.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.sante.priceindex.ui.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.sante.priceindex.ui.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action android:id="@+id/action_homeFragment_to_priceWatchFragment" app:destination="@id/priceWatchFragment" />
+        <action android:id="@+id/action_homeFragment_to_profitCalculatorFragment" app:destination="@id/profitCalculatorFragment" />
+        <action android:id="@+id/action_homeFragment_to_priceBoardFragment" app:destination="@id/priceBoardFragment" />
+        <action android:id="@+id/action_homeFragment_to_trendsFragment" app:destination="@id/trendsFragment" />
+        <action android:id="@+id/action_homeFragment_to_earningsFragment" app:destination="@id/earningsFragment" />
+        <action android:id="@+id/action_homeFragment_to_literacyFragment" app:destination="@id/literacyFragment" />
+        <action android:id="@+id/action_homeFragment_to_settingsFragment" app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/priceWatchFragment" android:name="com.sante.priceindex.ui.PriceWatchFragment" android:label="Price Watch" tools:layout="@layout/fragment_price_watch" />
+    <fragment android:id="@+id/profitCalculatorFragment" android:name="com.sante.priceindex.ui.ProfitCalculatorFragment" android:label="Profit Calculator" tools:layout="@layout/fragment_profit_calculator" />
+    <fragment android:id="@+id/priceBoardFragment" android:name="com.sante.priceindex.ui.PriceBoardFragment" android:label="Price Board" tools:layout="@layout/fragment_price_board" />
+    <fragment android:id="@+id/trendsFragment" android:name="com.sante.priceindex.ui.TrendsFragment" android:label="Market Trends" tools:layout="@layout/fragment_trends" />
+    <fragment android:id="@+id/earningsFragment" android:name="com.sante.priceindex.ui.EarningsFragment" android:label="Earnings Tracker" tools:layout="@layout/fragment_earnings" />
+    <fragment android:id="@+id/literacyFragment" android:name="com.sante.priceindex.ui.LiteracyFragment" android:label="Financial Literacy" tools:layout="@layout/fragment_literacy" />
+    <fragment android:id="@+id/settingsFragment" android:name="com.sante.priceindex.ui.SettingsFragment" android:label="Settings" tools:layout="@layout/fragment_settings" />
+
+</navigation>
